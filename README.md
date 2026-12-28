@@ -10,7 +10,7 @@ Use this task to read and transform your HTML documents.  Typical use cases incl
 
 ## Getting Started
 
-This plugin requires Grunt `~1.1.0` and Node `>=10.0`.
+This plugin requires Grunt `~1.1.0` and Node `>=20.18.1`.
 
 ```shell
 npm install grunt-dom-munger --save-dev

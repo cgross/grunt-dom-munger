@@ -22,18 +22,18 @@
   ],
   "main": "Gruntfile.js",
   "engines": {
-    "node": ">=10"
+    "node": ">=20.18.1"
   },
   "scripts": {
     "test": "grunt test"
   },
   "devDependencies": {
-    "grunt": "^1.1.0",
-    "grunt-contrib-clean": "^2.0.0",
-    "grunt-contrib-concat": "^1.0.1",
-    "grunt-contrib-jshint": "^3.0.0",
-    "grunt-contrib-nodeunit": "^3.0.0",
-    "grunt-contrib-uglify": "^5.0.1"
+    "grunt": "^1.6.3",
+    "grunt-contrib-clean": "^2.0.1",
+    "grunt-contrib-concat": "^2.1.0",
+    "grunt-contrib-jshint": "^3.2.0",
+    "grunt-contrib-nodeunit": "^5.0.0",
+    "grunt-contrib-uglify": "^5.2.2"
   },
   "peerDependencies": {
     "grunt": "^1.1.0"
@@ -45,6 +45,6 @@
     "cheerio"
   ],
   "dependencies": {
-    "cheerio": "^1.0.0-rc.10"
+    "cheerio": "^1.2.0"
   }
 }
