@@ -11,8 +11,8 @@ jobs:
           - macos-latest
           - windows-latest
         node_version:
-          - 10
-          - 16
+          - 22
+          - 24
     name: Node ${{ matrix.node_version }} on ${{ matrix.os }}
     steps:
       - name: Checkout
